@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Valentine Letter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  <title>Quà Valentine cho Li :3</title>
+</head>
+
+<body>
+  <!-- Envelope Screen -->
+  <div id="envelope-container">
+    <img src="envelope.png" alt="Envelope" id="envelope" />
+    <p>♡ Li oi bam vao day ne ♡</p>
+  </div>
+
+  <!-- Letter Screen -->
+  <div id="letter-container">
+    <div class="letter-window">
+      <h1 id="letter-title">Em có iu anh hong?</h1>
+
+      <img src="cat_heart.gif" class="cat" id="letter-cat" />
+
+      <div class="buttons" id="letter-buttons">
+        <img src="yes.png" class="btn yes-btn" alt="Yes" />
+
+        <div class="no-wrapper">
+          <img src="no.png" class="btn no-btn" alt="No" />
+        </div>
+      </div>
+
+      <p id="final-text" class="final-text" style="display: none">
+        <strong>Valentine</strong> Mong rang hom nay va ca nhung
+        ngay sau, em deu cam nhan
+        duoc hanh phuc theo cach rieng
+        cua minh. Anh yeu em ♡
+      </p>
+    </div>
+  </div>
+  <audio id="bg-music" src="valentine.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+
+</html>
